@@ -48,5 +48,16 @@ Switch:
 De switch werkte op de Nokia best goed. Het enige wat het niet deed is de kleuren maar dit is ivm dat ik gebruik maak van variabelen.
 ![IMG_5208](https://github.com/latoyaln/progressive-enhancement/assets/76912011/6841f9af-ebf6-451b-8c41-6a9307c85adc)
 
+### Microsoft Surface
 
+Carrousel:
+De Carrousel laat wel de kleuren zien maar de knoppen werkte niet.
+![IMG_5215](https://github.com/latoyaln/progressive-enhancement/assets/76912011/cd174236-5356-4524-a41d-d0d8bce37b3e)
 
+FAQ:
+De FAQ komt onder elkaar te staan net als bij de Nokia
+![IMG_5214](https://github.com/latoyaln/progressive-enhancement/assets/76912011/e603f074-4599-4742-abb4-716c71a09ea3)
+
+Switch:
+De switch werkt verder goed om de Surface
+![IMG_5213](https://github.com/latoyaln/progressive-enhancement/assets/76912011/6262cfbb-b235-488e-8be7-c6b52a3afb47)
