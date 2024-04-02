@@ -55,7 +55,7 @@ De Carrousel laat wel de kleuren zien maar de knoppen werkte niet.
 ![IMG_5215](https://github.com/latoyaln/progressive-enhancement/assets/76912011/cd174236-5356-4524-a41d-d0d8bce37b3e)
 
 FAQ:
-De FAQ komt onder elkaar te staan net als bij de Nokia
+De FAQ komt onder elkaar te staan net als bij de Nokia. Ook overlapt de H1 met de elementen.
 ![IMG_5214](https://github.com/latoyaln/progressive-enhancement/assets/76912011/e603f074-4599-4742-abb4-716c71a09ea3)
 
 Switch:
