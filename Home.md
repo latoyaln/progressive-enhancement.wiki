@@ -23,7 +23,7 @@ Met de buttons kan je naar volgende of vorige. Je zou ook door de carrousel kunn
 
 ![Faq schets.pdf](https://github.com/latoyaln/progressive-enhancement/files/14832852/Faq.schets.pdf)
 
-Als je op de plus klikt en/ of op het element dan klapt de details uit en zie je de <p> met antwoord op de vraag.
+Als je op de plus klikt en/ of op het element dan klapt de details uit en zie je de < p > met antwoord op de vraag.
 ![Faq breakdown.pdf](https://github.com/latoyaln/progressive-enhancement/files/14832855/Faq.breakdown.pdf)
 
 3. Switch: De switch maak ik met een input type checkbox. Ook heeft deze een label.
