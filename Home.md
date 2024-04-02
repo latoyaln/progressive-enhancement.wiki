@@ -30,3 +30,23 @@ Als je op de plus klikt en/ of op het element dan klapt de details uit en zie je
 
 ![Switch breakdown.pdf](https://github.com/latoyaln/progressive-enhancement/files/14832880/Switch.breakdown.pdf)
 
+## Test
+
+### Nokia
+
+Carrousel:
+Ik kon wel door de carrousel heen swipen alleen waren de kleuren niet te zien omdat ik gebruik maakte van variabelen. Ook deden de knoppen het niet omdat de Nokia geen JS ondersteunt.
+![IMG_5209](https://github.com/latoyaln/progressive-enhancement/assets/76912011/eec1b153-ef0c-4264-a17d-ca186b664c3d)
+
+![IMG_5209](https://github.com/latoyaln/progressive-enhancement/assets/76912011/eab66911-40b6-47f8-8215-db952e5bc4e3)
+
+FAQ:
+De tekst van de FAQ werkte wel en was te zien. Alleen kan je het niet uitklappen maar komt het standaard eronder staan. De interactie werkt dus niet echt maar je kan wel antwoorden op de vragen lezen.
+![IMG_5211](https://github.com/latoyaln/progressive-enhancement/assets/76912011/24633fd5-56fd-4fbd-9365-837be62ef8e5)
+
+Switch:
+De switch werkte op de Nokia best goed. Het enige wat het niet deed is de kleuren maar dit is ivm dat ik gebruik maak van variabelen.
+![IMG_5208](https://github.com/latoyaln/progressive-enhancement/assets/76912011/6841f9af-ebf6-451b-8c41-6a9307c85adc)
+
+
+
