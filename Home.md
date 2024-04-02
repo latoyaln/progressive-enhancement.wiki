@@ -15,4 +15,12 @@ Ik heb gekeken naar 3 verschillende componenten.
 
 ![Carrousel schets.pdf](https://github.com/latoyaln/progressive-enhancement/files/14832818/Carrousel.schets.pdf)
 
+Met de buttons kan je naar volgende of vorige. Je zou ook door de carrousel kunnen heen swipen. 
+
 ![Carrousel breakdown.pdf](https://github.com/latoyaln/progressive-enhancement/files/14832822/Carrousel.breakdown.pdf)
+
+2. FAQ. Bij de FAQ maak ik gebruik van de details element. Die zorgt ervoor dat je hem open kan klappen. De details heeft een summary die de vraag beschrijft.
+
+![Faq schets.pdf](https://github.com/latoyaln/progressive-enhancement/files/14832852/Faq.schets.pdf)
+
+![Faq breakdown.pdf](https://github.com/latoyaln/progressive-enhancement/files/14832855/Faq.breakdown.pdf)
